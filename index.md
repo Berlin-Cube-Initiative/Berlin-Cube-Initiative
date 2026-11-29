@@ -83,7 +83,7 @@ Please email us as soon as possible at berlin.cube.initiative@gmail.com. Your sp
 There will be no cash prizes. Instead, expect real, physical prizes for the top 3 teams and a little souvenir for every player. On top of that, there will be a raffle and a set of achievements.
 
 **What are these achievements?**
-We came up with a fun little minigame around the initiative mechanic that you can play like a sidequest during the event. All captains are encouraged to discuss their teams preferred dungeon beforehand. Find all information here.
+We came up with a fun little minigame around the initiative mechanic that you can play like a sidequest during the event. All captains are encouraged to discuss their teams preferred dungeon beforehand. Find all information [here]({{ '/achievements/' | relative_url }}).
 
 **Is food provided?**
 No. We don't provide food. There is a 45 minute lunch break each day, so plan your own lunch. Snacks and drinks to share are welcome.
