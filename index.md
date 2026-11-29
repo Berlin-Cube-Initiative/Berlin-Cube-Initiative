@@ -18,9 +18,9 @@
 | **Location** | [Hedwig Dohm Haus, Ziegelstr. 4, 10117 Berlin](https://www.google.com/maps/search/?api=1&query=Hedwig+Dohm+Haus+Ziegelstr.+4+10117+Berlin){:target="_blank" rel="noopener"} |
 | **Hours** | Doors: 8.30AM / Start: 9AM |
 | **Entry fee** | 10 EUR regular, 5 EUR student or 15 EUR supporter per player |
-| **Cube selected** | [PowerLSV Cube](https://cubecobra.com/cube/list/PowerLSV){:target="_blank" rel="noopener"} |
+| **Cube selected** | Slightly modified version of [PowerLSV Cube](https://cubecobra.com/cube/list/fca608e1-f4c9-4a83-b72c-cab045803e9c){:target="_blank" rel="noopener"} |
 | **Event structure** | 8 teams of 3 players each. We will play 4 drafts total: 3 drafts of Swiss + Finals/3rd place draft |
-| **Registration deadline** | 21 November 2026 (waitlist if we are full) |
+| **Registration deadline** | 21 November 2026 (currently waitlist) |
 | **Software** | [GuildGate](https://guildgate.app/){:target="_blank" rel="noopener"}, every player needs an account |
 
 Please arrive on time, especially on Saturday for check-in.
@@ -55,7 +55,7 @@ This event is for everyone, whatever your gender, sexuality, background, age, ab
 
 **House rules:** be respectful, use the name and pronouns people give you, keep trash talk friendly and help newcomers. Harassment, discrimination and unwanted attention are not tolerated, at the venue or online.
 
-If something happened,** or you feel unsafe or uncomfortable, tell any organizer or email berlin.cube.initiative@gmail.com. We take every report seriously and handle it discreetly. We may talk to the people involved to make sure everyone feels safe.
+If something happened, or you feel unsafe or uncomfortable, tell any organizer or email berlin.cube.initiative@gmail.com. We take every report seriously and handle it discreetly. We may talk to the people involved to make sure everyone feels safe.
 
 Need anything to make the weekend work for you? Email us and we will do our best.
   
@@ -66,18 +66,21 @@ Need anything to make the weekend work for you? Email us and we will do our best
 Not at all! Join our Discord and head to the team-finding channel to meet other players looking for teammates: [Find a team on Discord](https://discord.gg/gcKY4UhXcK){:target="_blank" rel="noopener"}
 
 **What if I need to cancel?**
-Please email us as soon as possible at berlin.cube.initiative@gmail.com. Your spot can then go to a team on the waitlist.-->
+Please email us as soon as possible at berlin.cube.initiative@gmail.com. Your spot can then go to a team on the waitlist.
 
 **What format is this?**
 
 - **4 rounds, 1 round = 1 draft.** Rounds 1 to 3 are Swiss, round 4 is the final round.
 - **Team draft:** two teams per pod. Every player plays all three opponents, so each draft has 9 matches. The first team to win 5 matches wins the draft.
 - **All matches are best of three.**
-- **Cubes:** All drafts are done with the [PowerLSV Cube](https://cubecobra.com/cube/list/PowerLSV){:target="_blank" rel="noopener"}.
+- **Cubes:** All drafts are done with a slightly modified [PowerLSV Cube](https://cubecobra.com/cube/list/fca608e1-f4c9-4a83-b72c-cab045803e9c){:target="_blank" rel="noopener"}.
 - For everything else, see [tournament rules]({{ '/rules/' | relative_url }}).
 
 **What prizes can I win?**
-There will be no cash prizes. Instead, expect real, physical prizes for the top 3 teams and a little souvenir for every player. On top of that, there will be a raffle and a set of achievements or even more surprises.
+There will be no cash prizes. Instead, expect real, physical prizes for the top 3 teams and a little souvenir for every player. On top of that, there will be a raffle and a set of achievements.
+
+**What are these achievements?**
+We came up with a fun little minigame around the initiative mechanic that you can play like a sidequest during the event. Find all information here.
 
 **Is food provided?**
 No. We don't provide food. There is a 45 minute lunch break each day, so plan your own lunch. Snacks and drinks to share are welcome.
