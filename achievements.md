@@ -10,12 +10,6 @@ Our second Cube Initiative Challenge has a unique theme: The Initiative. Inspire
 
 At the start of the event, each team chooses one of the three dungeons. Your goal is to complete its achievements, following the path and order shown on your dungeon card.
 
-Each dungeon represents a different kind of Magic player:
-
-- **Tomb of Spike, the Bloodlord:** For competitive players who enjoy winning, mastering the game, and proving their skills.
-- **Manor of the Mad Johnny:** For creative players who enjoy clever interactions, unusual strategies, and discovering interesting combinations.
-- **Timmy's Overgrown Maze:** For players who love big plays, exciting moments, powerful cards, and memorable experiences.
-
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 1rem; margin: 1.5rem 0;">
   <a href="{{ '/assets/Dungeon%20-%20Spike.png' | relative_url }}" target="_blank" rel="noopener" aria-label="Enlarge Tomb of Spike dungeon layout">
     <img src="{{ '/assets/Dungeon%20-%20Spike.png' | relative_url }}" alt="Tomb of Spike, the Bloodlord dungeon layout" style="width: 100%; height: auto;">
@@ -29,6 +23,35 @@ Each dungeon represents a different kind of Magic player:
 </div>
 
 ## How it works
+
+Each dungeon represents a different kind of Magic player:
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; margin: 1.5rem 0;">
+  <article style="position: relative; min-height: 260px; overflow: hidden; border-radius: 8px; color: white; background: #222;">
+    <img src="{{ '/assets/Spike%20fantasy.png' | relative_url }}" alt="Fantasy artwork for Tomb of Spike, the Bloodlord" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;">
+    <div style="position: absolute; inset: 0; background: linear-gradient(transparent 25%, rgba(0,0,0,.85));"></div>
+    <div style="position: absolute; right: 0; bottom: 0; left: 0; padding: 1rem;">
+      <h3 style="color: white; margin: 0 0 .4rem;">Tomb of Spike, the Bloodlord</h3>
+      <p style="margin: 0;">For competitive players who enjoy winning, mastering the game, and proving their skills.</p>
+    </div>
+  </article>
+  <article style="position: relative; min-height: 260px; overflow: hidden; border-radius: 8px; color: white; background: #222;">
+    <img src="{{ '/assets/Johnny%20fantasy.png' | relative_url }}" alt="Fantasy artwork for Manor of the Mad Johnny" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;">
+    <div style="position: absolute; inset: 0; background: linear-gradient(transparent 25%, rgba(0,0,0,.85));"></div>
+    <div style="position: absolute; right: 0; bottom: 0; left: 0; padding: 1rem;">
+      <h3 style="color: white; margin: 0 0 .4rem;">Manor of the Mad Johnny</h3>
+      <p style="margin: 0;">For creative players who enjoy clever interactions, unusual strategies, and discovering interesting combinations.</p>
+    </div>
+  </article>
+  <article style="position: relative; min-height: 260px; overflow: hidden; border-radius: 8px; color: white; background: #222;">
+    <img src="{{ '/assets/Timmy%20fantasy.png' | relative_url }}" alt="Fantasy artwork for Timmy's Overgrown Maze" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;">
+    <div style="position: absolute; inset: 0; background: linear-gradient(transparent 25%, rgba(0,0,0,.85));"></div>
+    <div style="position: absolute; right: 0; bottom: 0; left: 0; padding: 1rem;">
+      <h3 style="color: white; margin: 0 0 .4rem;">Timmy's Overgrown Maze</h3>
+      <p style="margin: 0;">For players who love big plays, exciting moments, powerful cards, and memorable experiences.</p>
+    </div>
+  </article>
+</div>
 
 Each team receives a double-sided dungeon card:
 
