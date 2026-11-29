@@ -32,7 +32,7 @@ It can be hard to give a reliable schedule for these kind of events, so please d
 - **8:30 AM:** Registration is up
 - **9:00 AM:** First draft starts
 - **Around 2:00 PM:** 45 minute lunch break
-- **Around 7:00 PM:** Everything finished
+- **Around 7:00 PM:** End
 
 ## Getting there
 
