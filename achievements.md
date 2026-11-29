@@ -16,6 +16,18 @@ Each dungeon represents a different kind of Magic player:
 - **Manor of the Mad Johnny:** For creative players who enjoy clever interactions, unusual strategies, and discovering interesting combinations.
 - **Timmy's Overgrown Maze:** For players who love big plays, exciting moments, powerful cards, and memorable experiences.
 
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 1rem; margin: 1.5rem 0;">
+  <a href="{{ '/assets/Dungeon%20-%20Spike.png' | relative_url }}" target="_blank" rel="noopener" aria-label="Enlarge Tomb of Spike dungeon layout">
+    <img src="{{ '/assets/Dungeon%20-%20Spike.png' | relative_url }}" alt="Tomb of Spike, the Bloodlord dungeon layout" style="width: 100%; height: auto;">
+  </a>
+  <a href="{{ '/assets/Dungeon%20-%20Johnny.png' | relative_url }}" target="_blank" rel="noopener" aria-label="Enlarge Manor of the Mad Johnny dungeon layout">
+    <img src="{{ '/assets/Dungeon%20-%20Johnny.png' | relative_url }}" alt="Manor of the Mad Johnny dungeon layout" style="width: 100%; height: auto;">
+  </a>
+  <a href="{{ '/assets/Dungeon%20-%20Timmy.png' | relative_url }}" target="_blank" rel="noopener" aria-label="Enlarge Timmy's Overgrown Maze dungeon layout">
+    <img src="{{ '/assets/Dungeon%20-%20Timmy.png' | relative_url }}" alt="Timmy's Overgrown Maze dungeon layout" style="width: 100%; height: auto;">
+  </a>
+</div>
+
 ## How it works
 
 Each team receives a double-sided dungeon card:
