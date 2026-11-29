@@ -6,7 +6,7 @@ permalink: /achievements/
 
 # Achievement Dungeons
 
-This BCI #2 has a unique theme: The Initiative. Inspired by Magic's dungeon-crawling mechanic, we're bringing that idea into the tournament with three themed Achievement Dungeons: a series of challenges where teams complete achievements by making their way through a dungeon's rooms.
+Our second Cube Initiative Challenge has a unique theme: The Initiative. Inspired by Magic's dungeon-crawling mechanic, we're bringing that idea into the tournament with three themed Achievement Dungeons: a series of challenges where teams complete achievements by making their way through a dungeon's rooms.
 
 At the start of the event, each team chooses one of the three dungeons. Your goal is to complete its achievements, following the path and order shown on your dungeon card.
 
