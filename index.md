@@ -20,10 +20,19 @@
 | **Entry fee** | 10 EUR regular, 5 EUR student or 15 EUR supporter per player |
 | **Cube selected** | Slightly modified version of [PowerLSV Cube](https://cubecobra.com/cube/list/fca608e1-f4c9-4a83-b72c-cab045803e9c){:target="_blank" rel="noopener"} |
 | **Event structure** | 8 teams of 3 players each. We will play 4 drafts total: 3 drafts of Swiss + Finals/3rd place draft |
-| **Registration deadline** | 21 November 2026 (currently waitlist) |
+| **Registration deadline** | 21 November 2026 (registration is closed) |
 | **Software** | [GuildGate](https://guildgate.app/){:target="_blank" rel="noopener"}, every player needs an account |
 
 Please arrive on time, especially on Saturday for check-in.
+
+## Schedule
+
+It can be hard to give a reliable schedule for these kind of events, so please don't expect these to be a 100% waterproof schedule. Both days follow the same rough pattern:
+
+- **8:30 AM:** Registration is up
+- **9:00 AM:** First draft starts
+- **Around 2:00 PM:** 45 minute lunch break
+- **Around 7:00 PM:** Everything finished
 
 ## Getting there
 
@@ -62,16 +71,21 @@ Need anything to make the weekend work for you? Email us and we will do our best
 
 ## ❓ FAQ
 
-**Is there a schedule?**
-It can be hard to give a reliable schedule for these kind of events, so please don't expect these to be a 100% waterproof schedule. We start the first draft at 9:00 AM both Saturday and Sunday, registration is up from 8:30 AM. We plan for a 45 minute lunch break both days around 2:00 PM and finishing everything at around 7:00 PM both days.
+## ❓ FAQ
 
-**I don't have a team. Is that a problem?**
+### Teams and registration
+
+#### I don't have a team. Is that a problem?
+
 Not at all! Join our Discord and head to the team-finding channel to meet other players looking for teammates: [Find a team on Discord](https://discord.gg/gcKY4UhXcK){:target="_blank" rel="noopener"}
 
-**What if I need to cancel?**
+#### What if I need to cancel?
+
 Please email us as soon as possible at berlin.cube.initiative@gmail.com. Your spot can then go to a team on the waitlist.
 
-**What format is this?**
+### Format and rules
+
+#### What format is this?
 
 - **4 rounds, 1 round = 1 draft.** Rounds 1 to 3 are Swiss, round 4 is the final round.
 - **Team draft:** two teams per pod. Every player plays all three opponents, so each draft has 9 matches. The first team to win 5 matches wins the draft.
@@ -79,24 +93,34 @@ Please email us as soon as possible at berlin.cube.initiative@gmail.com. Your sp
 - **Cubes:** All drafts are done with a slightly modified [PowerLSV Cube](https://cubecobra.com/cube/list/fca608e1-f4c9-4a83-b72c-cab045803e9c){:target="_blank" rel="noopener"}.
 - For everything else, see [tournament rules]({{ '/rules/' | relative_url }}).
 
-**What prizes can I win?**
-There will be no cash prizes. Instead, expect real, physical prizes for the top 3 teams and a little souvenir for every player. On top of that, there will be a raffle and a set of achievements.
+#### Where are the rules?
 
-**What are these achievements?**
-We came up with a fun little minigame around the initiative mechanic that you can play like a sidequest during the event. All captains are encouraged to discuss their teams preferred dungeon beforehand. Find all information [here]({{ '/achievements/' | relative_url }}).
-
-**Is food provided?**
-No. We don't provide food. There is a 45 minute lunch break each day, so plan your own lunch. Snacks and drinks to share are welcome.
-
-**What should I bring?**
-We provide the cubes, sleeves and some dice. Please bring your own playmat, a way to track life total, a pen and dice. You also need a phone or other device with your GuildGate account.
-
-**Where are the rules?**
 See the [tournament rules]({{ '/rules/' | relative_url }}).
 
-**Who do I ask if something is unclear?**
+### Prizes and achievements
+
+#### What prizes can I win?
+
+There will be no cash prizes. Instead, expect real, physical prizes for the top 3 teams and a little souvenir for every player. On top of that, there will be a raffle and a set of achievements.
+
+#### What are these achievements?
+
+We came up with a fun little minigame around the initiative mechanic that you can play like a sidequest during the event. All captains are encouraged to discuss their team's preferred dungeon beforehand. Find all information [here]({{ '/achievements/' | relative_url }}).
+
+### On the day
+
+#### Is food provided?
+
+No. We don't provide food. There is a 45 minute lunch break each day, so plan your own lunch. Snacks and drinks to share are welcome.
+
+#### What should I bring?
+
+We provide the cubes, sleeves and some dice. Please bring your own playmat, a way to track life total, a pen and dice. You also need a phone or other device with your GuildGate account.
+
+#### Who do I ask if something is unclear?
+
 Ask in our [event channel on Discord](https://discord.gg/X9w7s2Vv9J){:target="_blank" rel="noopener"}, or email us at berlin.cube.initiative@gmail.com.
 
 <p style="text-align:center; font-size:0.9em; margin-top:3rem;">
-  <a href="{{ '/privacy/' | relative_url }}">Privacy</a> · <a href="{{ '/impressum/' | relative_url }}">Impressum</a>
+  <a href="{{ '/' | relative_url }}">Home</a> · <a href="{{ '/rules/' | relative_url }}">Rules</a> · <a href="{{ '/achievements/' | relative_url }}">Achievement Dungeons</a> · <a href="{{ '/privacy/' | relative_url }}">Privacy</a> · <a href="{{ '/impressum/' | relative_url }}">Impressum</a>
 </p>
