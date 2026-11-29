@@ -71,8 +71,6 @@ Need anything to make the weekend work for you? Email us and we will do our best
 
 ## ❓ FAQ
 
-## ❓ FAQ
-
 ### Teams and registration
 
 #### I don't have a team. Is that a problem?
