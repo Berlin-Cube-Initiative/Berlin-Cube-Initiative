@@ -10,18 +10,6 @@ Our second Cube Initiative Challenge has a unique theme: The Initiative. Inspire
 
 At the start of the event, each team chooses one of the three dungeons. Your goal is to complete its achievements, following the path and order shown on your dungeon card.
 
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 1rem; margin: 1.5rem 0;">
-  <a href="{{ '/assets/Dungeon%20-%20Spike.png' | relative_url }}" target="_blank" rel="noopener" aria-label="Enlarge Tomb of Spike dungeon layout">
-    <img src="{{ '/assets/Dungeon%20-%20Spike.png' | relative_url }}" alt="Tomb of Spike, the Bloodlord dungeon layout" style="width: 100%; height: auto;">
-  </a>
-  <a href="{{ '/assets/Dungeon%20-%20Johnny.png' | relative_url }}" target="_blank" rel="noopener" aria-label="Enlarge Manor of the Mad Johnny dungeon layout">
-    <img src="{{ '/assets/Dungeon%20-%20Johnny.png' | relative_url }}" alt="Manor of the Mad Johnny dungeon layout" style="width: 100%; height: auto;">
-  </a>
-  <a href="{{ '/assets/Dungeon%20-%20Timmy.png' | relative_url }}" target="_blank" rel="noopener" aria-label="Enlarge Timmy's Overgrown Maze dungeon layout">
-    <img src="{{ '/assets/Dungeon%20-%20Timmy.png' | relative_url }}" alt="Timmy's Overgrown Maze dungeon layout" style="width: 100%; height: auto;">
-  </a>
-</div>
-
 ## How it works
 
 Each dungeon represents a different kind of Magic player:
@@ -57,6 +45,18 @@ Each team receives a double-sided dungeon card:
 
 - **Front:** Shows your dungeon's path and the achievements to complete.
 - **Back:** Lists the special conditions and instructions for your dungeon.
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 1rem; margin: 1.5rem 0;">
+  <a href="{{ '/assets/Dungeon%20-%20Spike.png' | relative_url }}" target="_blank" rel="noopener" aria-label="Enlarge Tomb of Spike dungeon layout">
+    <img src="{{ '/assets/Dungeon%20-%20Spike.png' | relative_url }}" alt="Tomb of Spike, the Bloodlord dungeon layout" style="width: 100%; height: auto;">
+  </a>
+  <a href="{{ '/assets/Dungeon%20-%20Johnny.png' | relative_url }}" target="_blank" rel="noopener" aria-label="Enlarge Manor of the Mad Johnny dungeon layout">
+    <img src="{{ '/assets/Dungeon%20-%20Johnny.png' | relative_url }}" alt="Manor of the Mad Johnny dungeon layout" style="width: 100%; height: auto;">
+  </a>
+  <a href="{{ '/assets/Dungeon%20-%20Timmy.png' | relative_url }}" target="_blank" rel="noopener" aria-label="Enlarge Timmy's Overgrown Maze dungeon layout">
+    <img src="{{ '/assets/Dungeon%20-%20Timmy.png' | relative_url }}" alt="Timmy's Overgrown Maze dungeon layout" style="width: 100%; height: auto;">
+  </a>
+</div>
 
 Each room represents an achievement. Complete it to move on to the next room. Each dungeon has its own twist:
 
