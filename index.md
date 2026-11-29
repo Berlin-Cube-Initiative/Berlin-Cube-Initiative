@@ -7,7 +7,7 @@
 <div class="event-intro">
   <p>Welcome! Join us for a competitive Vintage Cube Team Trio Draft: 8 teams of 3 players, two days, four drafts, lots of great Magic.</p>
 
-  <a class="btn" href="https://forms.gle/coQFSiNDdFchzTko7" target="_blank" rel="noopener">REGISTER YOUR TEAM NOW</a>
+  <a class="btn" href="https://forms.gle/coQFSiNDdFchzTko7" target="_blank" rel="noopener">JOIN WAITLIST</a>
 
   <p>Questions or just want to chat about the event? <a href="https://discord.gg/X9w7s2Vv9J" target="_blank" rel="noopener">Join us on Discord</a></p>
 </div>
@@ -62,6 +62,9 @@ Need anything to make the weekend work for you? Email us and we will do our best
 
 ## ❓ FAQ
 
+**Is there a schedule?**
+It can be hard to give a reliable schedule for these kind of events, so please don't expect these to be a 100% waterproof schedule. We start the first draft at 9:00 AM both Saturday and Sunday, registration is up from 8:30 AM. We plan for a 45 minute lunch break both days around 2:00 PM and finishing everything at around 7:00 PM both days.
+
 **I don't have a team. Is that a problem?**
 Not at all! Join our Discord and head to the team-finding channel to meet other players looking for teammates: [Find a team on Discord](https://discord.gg/gcKY4UhXcK){:target="_blank" rel="noopener"}
 
@@ -80,13 +83,13 @@ Please email us as soon as possible at berlin.cube.initiative@gmail.com. Your sp
 There will be no cash prizes. Instead, expect real, physical prizes for the top 3 teams and a little souvenir for every player. On top of that, there will be a raffle and a set of achievements.
 
 **What are these achievements?**
-We came up with a fun little minigame around the initiative mechanic that you can play like a sidequest during the event. Find all information here.
+We came up with a fun little minigame around the initiative mechanic that you can play like a sidequest during the event. All captains are encouraged to discuss their teams preferred dungeon beforehand. Find all information here.
 
 **Is food provided?**
 No. We don't provide food. There is a 45 minute lunch break each day, so plan your own lunch. Snacks and drinks to share are welcome.
 
 **What should I bring?**
-We provide the cubes, sleeves and some dice. Please bring your own playmat, a way to track life total and dice. You also need a phone or other device with your GuildGate account.
+We provide the cubes, sleeves and some dice. Please bring your own playmat, a way to track life total, a pen and dice. You also need a phone or other device with your GuildGate account.
 
 **Where are the rules?**
 See the [tournament rules]({{ '/rules/' | relative_url }}).
