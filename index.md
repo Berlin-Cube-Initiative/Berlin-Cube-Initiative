@@ -17,7 +17,7 @@
 | **Date** | Saturday 5 and Sunday 6 December 2026 |
 | **Location** | [Hedwig Dohm Haus, Ziegelstr. 4, 10117 Berlin](https://www.google.com/maps/search/?api=1&query=Hedwig+Dohm+Haus+Ziegelstr.+4+10117+Berlin){:target="_blank" rel="noopener"} |
 | **Hours** | Doors: 8.30AM / Start: 9AM |
-| **Entry fee** | 10 EUR regular, 5 EUR student or 15 EUR supporter per player |
+| **Participant contribution** | 10 EUR regular, 5 EUR student or 15 EUR supporter per player |
 | **Cube selected** | Slightly modified version of [PowerLSV Cube](https://cubecobra.com/cube/list/fca608e1-f4c9-4a83-b72c-cab045803e9c){:target="_blank" rel="noopener"} |
 | **Event structure** | 8 teams of 3 players each. We will play 4 drafts total: 3 drafts of Swiss + Finals/3rd place draft |
 | **Registration deadline** | 21 November 2026 (registration is closed) |
@@ -42,12 +42,12 @@ It can be hard to give a reliable schedule for these kind of events, so please d
 
 [Open the Venue Map](map.png){:target="_blank" rel="noopener"}
 
-## Registration and payment
+## Registration and cost contribution
 
 1. **Register your team** with the form above. One person per team, the captain, fills it in. Registration closes on **21 November 2026**. If we are full, you go on the waitlist.
 2. **Every player needs a GuildGate account.** We run the tournament there.
-3. There are **3 pricing tiers** for each player: 10 EUR regular entry, 5 EUR with a student discount and 15 EUR supporter tier if you want to support this and our next event.
-4. The **captain pays once for the whole team in cash**, either on the event date or in advance at a cube meetup in Berlin.
+3. Participants contribute to covering event costs. There are **3 contribution tiers** for each player: 10 EUR regular, 5 EUR with a student discount and 15 EUR supporter tier if you want to support this and our next event.
+4. The **captain contributes once for the whole team in cash**, either on the event date or in advance at a cube meetup in Berlin.
 
 ## Captains
 
@@ -122,3 +122,4 @@ Ask in our [event channel on Discord](https://discord.gg/X9w7s2Vv9J){:target="_b
 <p style="text-align:center; font-size:0.9em; margin-top:3rem;">
   <a href="{{ '/' | relative_url }}">Home</a> · <a href="{{ '/rules/' | relative_url }}">Rules</a> · <a href="{{ '/achievements/' | relative_url }}">Achievement Dungeons</a> · <a href="{{ '/privacy/' | relative_url }}">Privacy</a> · <a href="{{ '/impressum/' | relative_url }}">Impressum</a>
 </p>
+
