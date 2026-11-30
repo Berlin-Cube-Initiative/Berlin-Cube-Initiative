@@ -1,7 +1,7 @@
 <!-- # Cube Initiative Challenge #2
 ## December 5-6, 2026 / Team Trio Draft: Vintage Cube-->
 
-<link rel="icon" type="image/png" href="favicon.png">
+<link rel="icon" type="image/x-icon" href="{{ '/assets/favicon.ico' | relative_url }}">
 
 
 <div class="event-intro">
