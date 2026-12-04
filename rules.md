@@ -19,11 +19,11 @@ permalink: /rules/
 
 This is a friendly community event, so there are no official judges. We play at **Regular Rules Enforcement Level**.
 
-If a rules question comes up that nobody on your team can answer, the organizers can help with a ruling based on the rules information available online, as long as they are not your opponents. If [...]
+If a rules question comes up that nobody on your table can answer, the organizers can help with a ruling based on the rules information available online.
 
 ## Open decklists
 
-We use open decklists, which means your opponents can see what you played. Before each match, players look at their opponents' lists and return them afterwards. How exactly you submit your list is[...]
+We use open decklists, which means your opponents can see what you played. Before each match, players look at their opponents' lists and return them afterwards. Decklists are published via GuildGate.
 
 <!-- TODO: update with the final submission method -->
 
